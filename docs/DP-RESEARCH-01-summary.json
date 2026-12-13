@@ -1,0 +1,1025 @@
+{
+  "study": "DP-RESEARCH-01",
+  "generated_at_cst": "2026-12-13T14:10:20+08:00",
+  "ledger_path_label": "%TEMP%/dp10c/shadow_trades.jsonl (local offline 10C copy)",
+  "ledger_bytes": 733811,
+  "ledger_lines": 571,
+  "ledger_sha256": "275ADE9727336A6F9235E00C45AAFF263764095B3E7C71F7719C9631F4F9B344",
+  "ledger_mtime_cst": "2026-12-13T04:25:42+08:00",
+  "frozen_sample": {
+    "ledger_rows": [
+      532,
+      571
+    ],
+    "n": 40,
+    "sample_text_sha256": "D1158E8CA92331E75093ACDD892099D203F2AA728694E65C1394D49FCFF15D9C",
+    "legacy_prefix_sha256": "04F9DF0DEC9B792E2A84F47255A54BFB06A71FF7627CAAD1BB50DB4BFC53C9DC",
+    "legacy_prefix_expected": "04F9DF0DEC9B792E2A84F47255A54BFB06A71FF7627CAAD1BB50DB4BFC53C9DC",
+    "legacy_prefix_match": true,
+    "appended_rows_after_571": 0,
+    "duplicate_slugs": [],
+    "first_slug": "btc-updown-5m-1797020700",
+    "last_slug": "btc-updown-5m-1797103500",
+    "first_signal_cst": "2026-12-12 04:29:20",
+    "last_signal_cst": "2026-12-13 03:29:17"
+  },
+  "integrity": {
+    "n": 40,
+    "all_settled": true,
+    "settlement_source_all_gamma_outcome_prices": true,
+    "unique_slugs": 40,
+    "timestamp_errors": [],
+    "structure_errors": [],
+    "exact_money_check_errors": [],
+    "all_tracks_present_for_same_decisions": true,
+    "missing_counts": {},
+    "status_counts": {
+      "t250": {
+        "filled": 38,
+        "no_match": 1,
+        "unhealthy": 1
+      },
+      "t1000": {
+        "filled": 36,
+        "no_match": 4
+      }
+    },
+    "side_winner_counts": {
+      "Down->Down": 13,
+      "Down->Up": 3,
+      "Up->Down": 2,
+      "Up->Up": 22
+    },
+    "side_wins": {
+      "Up": 22,
+      "Down": 13
+    },
+    "side_losses": {
+      "Up": 2,
+      "Down": 3
+    }
+  },
+  "baseline_recompute": {
+    "side_to_winner": {
+      "decisions": 40,
+      "wins": 35,
+      "losses": 5
+    },
+    "direction_agree": {
+      "true": {
+        "n": 32,
+        "wins": 28,
+        "losses": 4,
+        "win_rate": 0.875,
+        "wilson_95": [
+          0.7193169451834978,
+          0.9502986561251991
+        ],
+        "rows": [
+          532,
+          533,
+          534,
+          535,
+          536,
+          537,
+          539,
+          540,
+          541,
+          542,
+          544,
+          546,
+          547,
+          548,
+          550,
+          551,
+          553,
+          554,
+          555,
+          556,
+          557,
+          558,
+          559,
+          560,
+          561,
+          562,
+          563,
+          564,
+          567,
+          569,
+          570,
+          571
+        ]
+      },
+      "false": {
+        "n": 8,
+        "wins": 7,
+        "losses": 1,
+        "win_rate": 0.875,
+        "wilson_95": [
+          0.5291118177871464,
+          0.9775825085499433
+        ],
+        "rows": [
+          538,
+          543,
+          545,
+          549,
+          552,
+          565,
+          566,
+          568
+        ]
+      }
+    },
+    "tracks": {
+      "250ms": {
+        "filled": 38,
+        "no_match": 1,
+        "unhealthy": 1,
+        "stale": 0,
+        "wins": 33,
+        "losses": 5,
+        "filled_win_rate": 0.868421052631579,
+        "net_pnl_usdc": "13.030844",
+        "avg_entry": "0.644474",
+        "median_entry": "0.625000",
+        "avg_slippage": "-0.001579",
+        "total_fee_usdc": "0.675500",
+        "avg_fee_usdc": "0.017776",
+        "total_fee_shares": "1.096439",
+        "total_slippage_cost_usdc": "-0.133691",
+        "avg_win_usdc": "0.546389",
+        "avg_loss_usdc": "-1.000000",
+        "profit_factor": "3.606169"
+      },
+      "1000ms": {
+        "filled": 36,
+        "no_match": 4,
+        "unhealthy": 0,
+        "stale": 0,
+        "wins": 31,
+        "losses": 5,
+        "filled_win_rate": 0.8611111111111112,
+        "net_pnl_usdc": "11.084007",
+        "avg_entry": "0.655000",
+        "median_entry": "0.645000",
+        "avg_slippage": "0.007778",
+        "total_fee_usdc": "0.621000",
+        "avg_fee_usdc": "0.017250",
+        "total_fee_shares": "0.996848",
+        "total_slippage_cost_usdc": "0.343395",
+        "avg_win_usdc": "0.518839",
+        "avg_loss_usdc": "-1.000000",
+        "profit_factor": "3.216801"
+      }
+    },
+    "time_series": {
+      "t250": {
+        "curve": [
+          {
+            "row": 532,
+            "signal_cst": "2026-12-12 04:29:20",
+            "pnl": "0.407142",
+            "cumulative": "0.407142"
+          },
+          {
+            "row": 533,
+            "signal_cst": "2026-12-12 04:59:09",
+            "pnl": "-1.000000",
+            "cumulative": "-0.592858"
+          },
+          {
+            "row": 534,
+            "signal_cst": "2026-12-12 06:14:21",
+            "pnl": "0.687931",
+            "cumulative": "0.095073"
+          },
+          {
+            "row": 535,
+            "signal_cst": "2026-12-12 07:19:15",
+            "pnl": "0.351370",
+            "cumulative": "0.446443"
+          },
+          {
+            "row": 536,
+            "signal_cst": "2026-12-12 07:54:05",
+            "pnl": "0.194578",
+            "cumulative": "0.641021"
+          },
+          {
+            "row": 537,
+            "signal_cst": "2026-12-12 07:59:01",
+            "pnl": "0.407142",
+            "cumulative": "1.048163"
+          },
+          {
+            "row": 538,
+            "signal_cst": "2026-12-12 08:39:24",
+            "pnl": "0.447059",
+            "cumulative": "1.495222"
+          },
+          {
+            "row": 539,
+            "signal_cst": "2026-12-12 08:54:38",
+            "pnl": "0.716667",
+            "cumulative": "2.211889"
+          },
+          {
+            "row": 540,
+            "signal_cst": "2026-12-12 10:29:21",
+            "pnl": "-1.000000",
+            "cumulative": "1.211889"
+          },
+          {
+            "row": 541,
+            "signal_cst": "2026-12-12 10:34:15",
+            "pnl": "0.607377",
+            "cumulative": "1.819266"
+          },
+          {
+            "row": 542,
+            "signal_cst": "2026-12-12 10:49:02",
+            "pnl": "0.746428",
+            "cumulative": "2.565694"
+          },
+          {
+            "row": 543,
+            "signal_cst": "2026-12-12 11:09:42",
+            "pnl": "0.746428",
+            "cumulative": "3.312122"
+          },
+          {
+            "row": 544,
+            "signal_cst": "2026-12-12 11:19:10",
+            "pnl": "0.000000",
+            "cumulative": "3.312122"
+          },
+          {
+            "row": 545,
+            "signal_cst": "2026-12-12 11:24:43",
+            "pnl": "0.746428",
+            "cumulative": "4.058550"
+          },
+          {
+            "row": 546,
+            "signal_cst": "2026-12-12 12:04:32",
+            "pnl": "0.876923",
+            "cumulative": "4.935473"
+          },
+          {
+            "row": 547,
+            "signal_cst": "2026-12-12 12:24:43",
+            "pnl": "0.607377",
+            "cumulative": "5.542850"
+          },
+          {
+            "row": 548,
+            "signal_cst": "2026-12-12 13:14:04",
+            "pnl": "0.534375",
+            "cumulative": "6.077225"
+          },
+          {
+            "row": 549,
+            "signal_cst": "2026-12-12 13:24:21",
+            "pnl": "-1.000000",
+            "cumulative": "5.077225"
+          },
+          {
+            "row": 550,
+            "signal_cst": "2026-12-12 13:54:27",
+            "pnl": "0.746428",
+            "cumulative": "5.823653"
+          },
+          {
+            "row": 551,
+            "signal_cst": "2026-12-12 14:04:05",
+            "pnl": "0.388028",
+            "cumulative": "6.211681"
+          },
+          {
+            "row": 552,
+            "signal_cst": "2026-12-12 14:29:42",
+            "pnl": "0.746428",
+            "cumulative": "6.958109"
+          },
+          {
+            "row": 553,
+            "signal_cst": "2026-12-12 14:44:42",
+            "pnl": "-1.000000",
+            "cumulative": "5.958109"
+          },
+          {
+            "row": 554,
+            "signal_cst": "2026-12-12 14:49:20",
+            "pnl": "0.777273",
+            "cumulative": "6.735382"
+          },
+          {
+            "row": 555,
+            "signal_cst": "2026-12-12 15:59:39",
+            "pnl": "0.746428",
+            "cumulative": "7.481810"
+          },
+          {
+            "row": 556,
+            "signal_cst": "2026-12-12 16:04:00",
+            "pnl": "0.582258",
+            "cumulative": "8.064068"
+          },
+          {
+            "row": 557,
+            "signal_cst": "2026-12-12 16:29:11",
+            "pnl": "0.633334",
+            "cumulative": "8.697402"
+          },
+          {
+            "row": 558,
+            "signal_cst": "2026-12-12 17:39:18",
+            "pnl": "0.557937",
+            "cumulative": "9.255339"
+          },
+          {
+            "row": 559,
+            "signal_cst": "2026-12-12 17:54:26",
+            "pnl": "0.716667",
+            "cumulative": "9.972006"
+          },
+          {
+            "row": 560,
+            "signal_cst": "2026-12-12 17:59:09",
+            "pnl": "0.809259",
+            "cumulative": "10.781265"
+          },
+          {
+            "row": 561,
+            "signal_cst": "2026-12-12 18:09:05",
+            "pnl": "0.426811",
+            "cumulative": "11.208076"
+          },
+          {
+            "row": 562,
+            "signal_cst": "2026-12-12 18:14:27",
+            "pnl": "0.534375",
+            "cumulative": "11.742451"
+          },
+          {
+            "row": 563,
+            "signal_cst": "2026-12-12 19:29:39",
+            "pnl": "0.237500",
+            "cumulative": "11.979951"
+          },
+          {
+            "row": 564,
+            "signal_cst": "2026-12-12 19:34:23",
+            "pnl": "0.316666",
+            "cumulative": "12.296617"
+          },
+          {
+            "row": 565,
+            "signal_cst": "2026-12-12 20:04:34",
+            "pnl": "0.316666",
+            "cumulative": "12.613283"
+          },
+          {
+            "row": 566,
+            "signal_cst": "2026-12-12 20:19:40",
+            "pnl": "0.222840",
+            "cumulative": "12.836123"
+          },
+          {
+            "row": 567,
+            "signal_cst": "2026-12-12 22:29:12",
+            "pnl": "0.300000",
+            "cumulative": "13.136123"
+          },
+          {
+            "row": 568,
+            "signal_cst": "2026-12-13 00:29:47",
+            "pnl": "0.000000",
+            "cumulative": "13.136123"
+          },
+          {
+            "row": 569,
+            "signal_cst": "2026-12-13 00:54:04",
+            "pnl": "0.426811",
+            "cumulative": "13.562934"
+          },
+          {
+            "row": 570,
+            "signal_cst": "2026-12-13 03:14:00",
+            "pnl": "0.467910",
+            "cumulative": "14.030844"
+          },
+          {
+            "row": 571,
+            "signal_cst": "2026-12-13 03:29:17",
+            "pnl": "-1.000000",
+            "cumulative": "13.030844"
+          }
+        ],
+        "final": "13.030844",
+        "max_drawdown": "1.000000",
+        "max_drawdown_peak_row": 532,
+        "max_drawdown_trough_row": 533,
+        "max_consecutive_losses": 1
+      },
+      "t1000": {
+        "curve": [
+          {
+            "row": 532,
+            "signal_cst": "2026-12-12 04:29:20",
+            "pnl": "0.407142",
+            "cumulative": "0.407142"
+          },
+          {
+            "row": 533,
+            "signal_cst": "2026-12-12 04:59:09",
+            "pnl": "-1.000000",
+            "cumulative": "-0.592858"
+          },
+          {
+            "row": 534,
+            "signal_cst": "2026-12-12 06:14:21",
+            "pnl": "0.687931",
+            "cumulative": "0.095073"
+          },
+          {
+            "row": 535,
+            "signal_cst": "2026-12-12 07:19:15",
+            "pnl": "0.351370",
+            "cumulative": "0.446443"
+          },
+          {
+            "row": 536,
+            "signal_cst": "2026-12-12 07:54:05",
+            "pnl": "0.194578",
+            "cumulative": "0.641021"
+          },
+          {
+            "row": 537,
+            "signal_cst": "2026-12-12 07:59:01",
+            "pnl": "0.467910",
+            "cumulative": "1.108931"
+          },
+          {
+            "row": 538,
+            "signal_cst": "2026-12-12 08:39:24",
+            "pnl": "0.407142",
+            "cumulative": "1.516073"
+          },
+          {
+            "row": 539,
+            "signal_cst": "2026-12-12 08:54:38",
+            "pnl": "0.447059",
+            "cumulative": "1.963132"
+          },
+          {
+            "row": 540,
+            "signal_cst": "2026-12-12 10:29:21",
+            "pnl": "-1.000000",
+            "cumulative": "0.963132"
+          },
+          {
+            "row": 541,
+            "signal_cst": "2026-12-12 10:34:15",
+            "pnl": "0.000000",
+            "cumulative": "0.963132"
+          },
+          {
+            "row": 542,
+            "signal_cst": "2026-12-12 10:49:02",
+            "pnl": "0.746428",
+            "cumulative": "1.709560"
+          },
+          {
+            "row": 543,
+            "signal_cst": "2026-12-12 11:09:42",
+            "pnl": "0.746428",
+            "cumulative": "2.455988"
+          },
+          {
+            "row": 544,
+            "signal_cst": "2026-12-12 11:19:10",
+            "pnl": "0.000000",
+            "cumulative": "2.455988"
+          },
+          {
+            "row": 545,
+            "signal_cst": "2026-12-12 11:24:43",
+            "pnl": "0.746428",
+            "cumulative": "3.202416"
+          },
+          {
+            "row": 546,
+            "signal_cst": "2026-12-12 12:04:32",
+            "pnl": "0.777273",
+            "cumulative": "3.979689"
+          },
+          {
+            "row": 547,
+            "signal_cst": "2026-12-12 12:24:43",
+            "pnl": "0.607377",
+            "cumulative": "4.587066"
+          },
+          {
+            "row": 548,
+            "signal_cst": "2026-12-12 13:14:04",
+            "pnl": "0.511539",
+            "cumulative": "5.098605"
+          },
+          {
+            "row": 549,
+            "signal_cst": "2026-12-12 13:24:21",
+            "pnl": "-1.000000",
+            "cumulative": "4.098605"
+          },
+          {
+            "row": 550,
+            "signal_cst": "2026-12-12 13:54:27",
+            "pnl": "0.809259",
+            "cumulative": "4.907864"
+          },
+          {
+            "row": 551,
+            "signal_cst": "2026-12-12 14:04:05",
+            "pnl": "0.388028",
+            "cumulative": "5.295892"
+          },
+          {
+            "row": 552,
+            "signal_cst": "2026-12-12 14:29:42",
+            "pnl": "0.687931",
+            "cumulative": "5.983823"
+          },
+          {
+            "row": 553,
+            "signal_cst": "2026-12-12 14:44:42",
+            "pnl": "-1.000000",
+            "cumulative": "4.983823"
+          },
+          {
+            "row": 554,
+            "signal_cst": "2026-12-12 14:49:20",
+            "pnl": "0.777273",
+            "cumulative": "5.761096"
+          },
+          {
+            "row": 555,
+            "signal_cst": "2026-12-12 15:59:39",
+            "pnl": "0.746428",
+            "cumulative": "6.507524"
+          },
+          {
+            "row": 556,
+            "signal_cst": "2026-12-12 16:04:00",
+            "pnl": "0.557937",
+            "cumulative": "7.065461"
+          },
+          {
+            "row": 557,
+            "signal_cst": "2026-12-12 16:29:11",
+            "pnl": "0.582258",
+            "cumulative": "7.647719"
+          },
+          {
+            "row": 558,
+            "signal_cst": "2026-12-12 17:39:18",
+            "pnl": "0.407142",
+            "cumulative": "8.054861"
+          },
+          {
+            "row": 559,
+            "signal_cst": "2026-12-12 17:54:26",
+            "pnl": "0.716667",
+            "cumulative": "8.771528"
+          },
+          {
+            "row": 560,
+            "signal_cst": "2026-12-12 17:59:09",
+            "pnl": "0.809259",
+            "cumulative": "9.580787"
+          },
+          {
+            "row": 561,
+            "signal_cst": "2026-12-12 18:09:05",
+            "pnl": "0.426811",
+            "cumulative": "10.007598"
+          },
+          {
+            "row": 562,
+            "signal_cst": "2026-12-12 18:14:27",
+            "pnl": "0.000000",
+            "cumulative": "10.007598"
+          },
+          {
+            "row": 563,
+            "signal_cst": "2026-12-12 19:29:39",
+            "pnl": "0.180952",
+            "cumulative": "10.188550"
+          },
+          {
+            "row": 564,
+            "signal_cst": "2026-12-12 19:34:23",
+            "pnl": "0.316666",
+            "cumulative": "10.505216"
+          },
+          {
+            "row": 565,
+            "signal_cst": "2026-12-12 20:04:34",
+            "pnl": "0.351370",
+            "cumulative": "10.856586"
+          },
+          {
+            "row": 566,
+            "signal_cst": "2026-12-12 20:19:40",
+            "pnl": "0.222840",
+            "cumulative": "11.079426"
+          },
+          {
+            "row": 567,
+            "signal_cst": "2026-12-12 22:29:12",
+            "pnl": "0.283766",
+            "cumulative": "11.363192"
+          },
+          {
+            "row": 568,
+            "signal_cst": "2026-12-13 00:29:47",
+            "pnl": "0.000000",
+            "cumulative": "11.363192"
+          },
+          {
+            "row": 569,
+            "signal_cst": "2026-12-13 00:54:04",
+            "pnl": "0.369445",
+            "cumulative": "11.732637"
+          },
+          {
+            "row": 570,
+            "signal_cst": "2026-12-13 03:14:00",
+            "pnl": "0.351370",
+            "cumulative": "12.084007"
+          },
+          {
+            "row": 571,
+            "signal_cst": "2026-12-13 03:29:17",
+            "pnl": "-1.000000",
+            "cumulative": "11.084007"
+          }
+        ],
+        "final": "11.084007",
+        "max_drawdown": "1.000000",
+        "max_drawdown_peak_row": 532,
+        "max_drawdown_trough_row": 533,
+        "max_consecutive_losses": 1
+      }
+    }
+  },
+  "side_winner_margins": {
+    "wins": {
+      "n": 35,
+      "mean_abs": 8.988767571428571,
+      "median_abs": 5.996609,
+      "min_abs": 0.722893,
+      "max_abs": 38.826857
+    },
+    "losses": {
+      "n": 5,
+      "mean_abs": 3.4444285999999997,
+      "median_abs": 3.634061,
+      "min_abs": 0.921252,
+      "max_abs": 6.176043
+    },
+    "all": {
+      "n": 40,
+      "mean_abs": 8.2957252,
+      "median_abs": 4.842426,
+      "min_abs": 0.722893,
+      "max_abs": 38.826857
+    }
+  },
+  "elapsed_s": {
+    "all": {
+      "min": 240,
+      "max": 287,
+      "median": 260.5
+    },
+    "wins": {
+      "median": 260
+    },
+    "losses": {
+      "median": 261
+    }
+  },
+  "losses": [
+    {
+      "ledger_row": 533,
+      "slug": "btc-updown-5m-1797022500",
+      "signal_ts_cst": "2026-12-12 04:59:09",
+      "elapsed_s": 249,
+      "side": "Up",
+      "winner": "Down",
+      "direction_agree": true,
+      "local_direction": "Down",
+      "signal_spot_direction_vs_model_t0": "Up",
+      "official_ptb": "46505.05399286",
+      "local_t0": "46529.730000",
+      "model_t0_usd": "46506.698480",
+      "ptb_basis_usd": "-24.676007",
+      "official_ptb_minus_model_t0_usd": "-1.644487",
+      "official_final": "46498.87794971",
+      "local_end_twap": "46499.484647",
+      "official_final_minus_ptb_usd": "-6.176043",
+      "local_end_minus_local_t0_usd": "-30.245353",
+      "twap_error_usd": "0.60669737",
+      "p_fair": 0.8487227090050027,
+      "edge": 0.20872270900500267,
+      "ask_sig": "0.64",
+      "t250_status": "filled",
+      "t250_entry_price": "0.60",
+      "t250_slippage": "-0.04",
+      "t250_net_pnl_usdc": "-1.000000",
+      "t1000_status": "filled",
+      "t1000_entry_price": "0.58",
+      "t1000_slippage": "-0.06",
+      "t1000_net_pnl_usdc": "-1.000000"
+    },
+    {
+      "ledger_row": 540,
+      "slug": "btc-updown-5m-1797042300",
+      "signal_ts_cst": "2026-12-12 10:29:21",
+      "elapsed_s": 261,
+      "side": "Down",
+      "winner": "Up",
+      "direction_agree": true,
+      "local_direction": "Up",
+      "signal_spot_direction_vs_model_t0": "Down",
+      "official_ptb": "47387.42584947",
+      "local_t0": "47366.950000",
+      "model_t0_usd": "47385.564185",
+      "ptb_basis_usd": "20.475849",
+      "official_ptb_minus_model_t0_usd": "1.861665",
+      "official_final": "47392.37602460",
+      "local_end_twap": "47389.919552",
+      "official_final_minus_ptb_usd": "4.950175",
+      "local_end_minus_local_t0_usd": "22.969552",
+      "twap_error_usd": "-2.45647230",
+      "p_fair": 0.7702689194866286,
+      "edge": 0.20026891948662862,
+      "ask_sig": "0.57",
+      "t250_status": "filled",
+      "t250_entry_price": "0.57",
+      "t250_slippage": "0.00",
+      "t250_net_pnl_usdc": "-1.000000",
+      "t1000_status": "filled",
+      "t1000_entry_price": "0.57",
+      "t1000_slippage": "0.00",
+      "t1000_net_pnl_usdc": "-1.000000"
+    },
+    {
+      "ledger_row": 549,
+      "slug": "btc-updown-5m-1797052800",
+      "signal_ts_cst": "2026-12-12 13:24:21",
+      "elapsed_s": 261,
+      "side": "Down",
+      "winner": "Up",
+      "direction_agree": false,
+      "local_direction": "Down",
+      "signal_spot_direction_vs_model_t0": "Down",
+      "official_ptb": "47493.67297745",
+      "local_t0": "47503.950000",
+      "model_t0_usd": "47496.181682",
+      "ptb_basis_usd": "-10.277023",
+      "official_ptb_minus_model_t0_usd": "-2.508705",
+      "official_final": "47495.21358990",
+      "local_end_twap": "47496.270247",
+      "official_final_minus_ptb_usd": "1.540612",
+      "local_end_minus_local_t0_usd": "-7.679753",
+      "twap_error_usd": "1.05665677",
+      "p_fair": 0.8932624197811274,
+      "edge": 0.1232624197811274,
+      "ask_sig": "0.77",
+      "t250_status": "filled",
+      "t250_entry_price": "0.77",
+      "t250_slippage": "0.00",
+      "t250_net_pnl_usdc": "-1.000000",
+      "t1000_status": "filled",
+      "t1000_entry_price": "0.77",
+      "t1000_slippage": "0.00",
+      "t1000_net_pnl_usdc": "-1.000000"
+    },
+    {
+      "ledger_row": 553,
+      "slug": "btc-updown-5m-1797057600",
+      "signal_ts_cst": "2026-12-12 14:44:42",
+      "elapsed_s": 282,
+      "side": "Up",
+      "winner": "Down",
+      "direction_agree": true,
+      "local_direction": "Down",
+      "signal_spot_direction_vs_model_t0": "Up",
+      "official_ptb": "47529.29389034",
+      "local_t0": "47530.575000",
+      "model_t0_usd": "47528.716350",
+      "ptb_basis_usd": "-1.281110",
+      "official_ptb_minus_model_t0_usd": "0.577541",
+      "official_final": "47528.37263842",
+      "local_end_twap": "47527.918251",
+      "official_final_minus_ptb_usd": "-0.921252",
+      "local_end_minus_local_t0_usd": "-2.656749",
+      "twap_error_usd": "-0.45438738",
+      "p_fair": 0.9175433912585196,
+      "edge": 0.25754339125851955,
+      "ask_sig": "0.66",
+      "t250_status": "filled",
+      "t250_entry_price": "0.60",
+      "t250_slippage": "-0.06",
+      "t250_net_pnl_usdc": "-1.000000",
+      "t1000_status": "filled",
+      "t1000_entry_price": "0.60",
+      "t1000_slippage": "-0.06",
+      "t1000_net_pnl_usdc": "-1.000000"
+    },
+    {
+      "ledger_row": 571,
+      "slug": "btc-updown-5m-1797103500",
+      "signal_ts_cst": "2026-12-13 03:29:17",
+      "elapsed_s": 257,
+      "side": "Down",
+      "winner": "Up",
+      "direction_agree": true,
+      "local_direction": "Up",
+      "signal_spot_direction_vs_model_t0": "Down",
+      "official_ptb": "47727.16736624",
+      "local_t0": "47713.330000",
+      "model_t0_usd": "47727.707026",
+      "ptb_basis_usd": "13.837366",
+      "official_ptb_minus_model_t0_usd": "-0.539660",
+      "official_final": "47730.80142761",
+      "local_end_twap": "47731.861398",
+      "official_final_minus_ptb_usd": "3.634061",
+      "local_end_minus_local_t0_usd": "18.531398",
+      "twap_error_usd": "1.05997001",
+      "p_fair": 0.7964063760592137,
+      "edge": 0.13640637605921369,
+      "ask_sig": "0.66",
+      "t250_status": "filled",
+      "t250_entry_price": "0.64",
+      "t250_slippage": "-0.02",
+      "t250_net_pnl_usdc": "-1.000000",
+      "t1000_status": "filled",
+      "t1000_entry_price": "0.64",
+      "t1000_slippage": "-0.02",
+      "t1000_net_pnl_usdc": "-1.000000"
+    }
+  ],
+  "ptb_basis": {
+    "definition": "official_price_to_beat - local_t0; local_t0 is the boundary spot audit value, not the model's t0_usd",
+    "audit_basis_stats": {
+      "n": 40,
+      "mean": -0.31581049999999994,
+      "median": -1.1547005000000001,
+      "p05": -20.25931165,
+      "p95": 20.712990049999988,
+      "min": -31.701731,
+      "max": 37.850344,
+      "stdev": 13.192693415031309,
+      "negative_count": 22,
+      "positive_count": 18,
+      "zero_count": 0,
+      "median_convention": "average of the two middle order statistics for even n; the 10C report printed the lower middle sample",
+      "middle_order_values": [
+        -1.28111,
+        -1.028291
+      ]
+    },
+    "model_threshold_gap_stats": {
+      "n": 40,
+      "mean": -0.10503320000000001,
+      "median": -0.281594,
+      "min": -5.641487,
+      "max": 6.470458,
+      "stdev": 1.8902625223102958
+    },
+    "model_gap_definition": "official_price_to_beat - t0_usd (t0_usd is causal TWAP used by p_fair)",
+    "groups": {
+      "by_side": {
+        "Down": {
+          "n": 16,
+          "mean": -3.6416094375,
+          "median": -3.470523,
+          "min": -31.701731,
+          "max": 20.475849,
+          "wins": 13,
+          "losses": 3
+        },
+        "Up": {
+          "n": 24,
+          "mean": 1.901388791666667,
+          "median": 0.8782439999999999,
+          "min": -24.676007,
+          "max": 37.850344,
+          "wins": 22,
+          "losses": 2
+        }
+      },
+      "by_winner": {
+        "Down": {
+          "n": 15,
+          "mean": -7.217270666666667,
+          "median": -3.601688,
+          "min": -31.701731,
+          "max": 13.470894,
+          "wins": 13,
+          "losses": 2
+        },
+        "Up": {
+          "n": 25,
+          "mean": 3.8250656,
+          "median": 1.944777,
+          "min": -20.026854,
+          "max": 37.850344,
+          "wins": 22,
+          "losses": 3
+        }
+      },
+      "by_direction_agree": {
+        "False": {
+          "n": 8,
+          "mean": -4.086822875,
+          "median": -3.7804840000000004,
+          "min": -20.026854,
+          "max": 13.470894,
+          "wins": 7,
+          "losses": 1
+        },
+        "True": {
+          "n": 32,
+          "mean": 0.62694259375,
+          "median": 0.0845005,
+          "min": -31.701731,
+          "max": 37.850344,
+          "wins": 28,
+          "losses": 4
+        }
+      },
+      "by_side_correct": {
+        "False": {
+          "n": 5,
+          "mean": -0.3841849999999997,
+          "median": -1.28111,
+          "min": -24.676007,
+          "max": 20.475849,
+          "wins": 0,
+          "losses": 5
+        },
+        "True": {
+          "n": 35,
+          "mean": -0.3060427142857143,
+          "median": -1.028291,
+          "min": -31.701731,
+          "max": 37.850344,
+          "wins": 35,
+          "losses": 0
+        }
+      }
+    },
+    "correlations_exploratory_only": {
+      "pearson_basis_vs_250_pnl": 0.0014074123067795345,
+      "spearman_basis_vs_250_pnl": 0.007714775497113662,
+      "pearson_model_gap_vs_250_pnl": 0.01608612982302171,
+      "spearman_model_gap_vs_250_pnl": 0.033211167688794174,
+      "spearman_basis_vs_agree": 0.21657404091210497
+    }
+  },
+  "track_difference": {
+    "extra_250_fills": [
+      541,
+      562
+    ],
+    "extra_250_pnl": "1.141752",
+    "both_nonfill": [
+      544,
+      568
+    ],
+    "common_filled_n": 36,
+    "common_250_pnl": "11.889092",
+    "common_1000_pnl": "11.084007",
+    "common_pnl_diff": "0.805085",
+    "total_pnl_diff": "1.946837",
+    "common_win_gross_shares_diff": "0.847458",
+    "common_win_fee_shares_diff": "0.042373",
+    "identity_check": true
+  },
+  "data_quality": {
+    "watchdog_events": 84,
+    "disconnect_events": 142,
+    "untrusted_intervals": 226,
+    "new_cohort_signals_inside_untrusted_intervals": 0,
+    "book_full_false_transitions": 4,
+    "heartbeat_ws_book_false": 2,
+    "max_book_age_ms": 5589,
+    "book_stale_reason_count": 0,
+    "ordinary_closure_target_frame_recovery": "unverified",
+    "per_decision_signal_book_health": "not recorded in ledger (40/40 missing)"
+  }
+}

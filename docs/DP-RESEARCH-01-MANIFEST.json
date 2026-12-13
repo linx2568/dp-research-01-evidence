@@ -1,0 +1,88 @@
+{
+  "study": "DP-RESEARCH-01",
+  "generated_at_cst": "2026-12-13T14:21:20+08:00",
+  "scope": "DP-LIVE-10C frozen Post-Gate cohort, ledger rows 532-571, n=40",
+  "source_data": {
+    "label": "%TEMP%/dp10c/shadow_trades.jsonl",
+    "duplicate_label": "%TEMP%/dp04r/evidence/shadow_trades.jsonl",
+    "bytes": 733811,
+    "lines": 571,
+    "sha256": "275ADE9727336A6F9235E00C45AAFF263764095B3E7C71F7719C9631F4F9B344",
+    "mtime_cst": "2026-12-13T04:25:42+08:00"
+  },
+  "frozen_sample": {
+    "rows": "532-571",
+    "n": 40,
+    "sample_text_sha256": "D1158E8CA92331E75093ACDD892099D203F2AA728694E65C1394D49FCFF15D9C",
+    "legacy_prefix_sha256": "04F9DF0DEC9B792E2A84F47255A54BFB06A71FF7627CAAD1BB50DB4BFC53C9DC",
+    "appended_rows_after_571": 0
+  },
+  "artifacts": [
+    {
+      "path": "docs/DP-RESEARCH-01-REPORT.md",
+      "bytes": 33786,
+      "sha256": "239CC5560C5634AB8DBE8A24BA6EC7E95650651228266C085A7CAF864006785D",
+      "role": "report"
+    },
+    {
+      "path": "docs/DP-RESEARCH-01-decisions.csv",
+      "bytes": 28667,
+      "sha256": "6A81EEFFFF5F3E0EEC5279DFAF0B59D9B9DC48A25D27588030C8761135466804",
+      "role": "decision_table"
+    },
+    {
+      "path": "docs/DP-RESEARCH-01-summary.json",
+      "bytes": 29373,
+      "sha256": "D316567B241E72C66354F148CDF7D94016852FD4E734390A4D55CB78E06BC69A",
+      "role": "machine_summary"
+    },
+    {
+      "path": "docs/DP-RESEARCH-01-data-dictionary.md",
+      "bytes": 7543,
+      "sha256": "9A849BA8722B51DA9C35A795485A7EE0E1C4BC3D6843EAEEA42378FB8ED317F4",
+      "role": "data_dictionary"
+    },
+    {
+      "path": "docs/DP-RESEARCH-01-charts/basis-vs-model-gap.png",
+      "bytes": 44303,
+      "sha256": "349C526038C5EA56281228CC5F19D694CE66DDBDE0879374772E0E994AEEC5AA",
+      "role": "chart"
+    },
+    {
+      "path": "docs/DP-RESEARCH-01-charts/cumulative-pnl.png",
+      "bytes": 46053,
+      "sha256": "F0F3FCC764CE6397121AD79956B915521B8A0BAA82570E261906D838BFF78E67",
+      "role": "chart"
+    },
+    {
+      "path": "docs/DP-RESEARCH-01-charts/per-decision-pnl.png",
+      "bytes": 46364,
+      "sha256": "80AC465BE0295A6A813609764E388BB6FCE2895F953028B33FE9A73E2D380231",
+      "role": "chart"
+    },
+    {
+      "path": "docs/DP-RESEARCH-01-charts/ptb-basis-histogram.png",
+      "bytes": 31353,
+      "sha256": "D71D284F843EED1220E6555D0042E482F48950C80224B18D72BAFE1C3E887881",
+      "role": "chart"
+    },
+    {
+      "path": "docs/DP-RESEARCH-01-charts/ptb-basis-scatter.png",
+      "bytes": 42510,
+      "sha256": "762A324B41FAD0712EFF289D6654F6924D50D73113C39F0FEF0B3781D9FD382B",
+      "role": "chart"
+    }
+  ],
+  "public_paths": "https://github.com/linx2568/dp-research-01-evidence (sanitized docs copy)",
+  "production_isolation": [
+    "no SSH to production VPS",
+    "no read/write of production shadow state",
+    "no dp-shadow restart or redeploy",
+    "no dp-live start",
+    "no kill-switch change",
+    "no trading credentials loaded",
+    "no real orders"
+  ],
+  "public_repo": "https://github.com/linx2568/dp-research-01-evidence",
+  "raw_base": "https://raw.githubusercontent.com/linx2568/dp-research-01-evidence/main/docs"
+}
